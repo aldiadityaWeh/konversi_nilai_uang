@@ -1,17 +1,17 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+import React from "react";
+import ReactDOM from "react-dom/client";
+import "./index.css"; // PENTING: Memuat CSS global
+import "./app.css"; // Memuat CSS untuk layout komponen App
+import App from "./App";
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+// Dapatkan root DOM element
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+// Render komponen utama App ke dalam root
 root.render(
   <React.StrictMode>
     <App />
   </React.StrictMode>
 );
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+// CATATAN: Fungsi reportWebVitals telah dihapus karena tidak dibutuhkan.

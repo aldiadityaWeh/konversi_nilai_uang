@@ -1,13 +1,53 @@
+/* PENTING: Direktif Tailwind harus diletakkan di bagian paling atas */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  File: style.css (Migrasi dari proyek lama Anda)
+  Gaya CSS kustom untuk tata letak, tipografi, dan elemen interaktif.
+*/
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: "Inter", sans-serif;
+  /* Background gradient lembut untuk tampilan yang lebih dinamis */
+  background: linear-gradient(135deg, #e0f2fe 0%, #d1e5f8 100%);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Card utama konverter
+   CATATAN: Gaya ini SEBAGIAN BESAR sudah dipindahkan ke Tailwind classes di CurrencyConverter.js,
+   tetapi beberapa properti custom (seperti margin auto, max-width) tetap relevan
+*/
+.converter-card {
+  max-width: 500px;
+  /* Centering card pada layar desktop */
+  margin: 4rem auto;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 15px 40px rgba(10, 25, 40, 0.15);
+  border: 1px solid #e0e7ff;
+}
+
+/* Label input */
+.input-group label {
+  font-weight: 700;
+  color: #1f2937;
+}
+
+/* --- Gaya Bendera dan Dropdown Kustom --- */
+.flag-input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  /* Tailwind classes sudah menggantikan border, rounded, shadow, dan padding */
+}
+
+/* --- Perbaikan Masalah Overflow --- */
+#resultDisplay {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  margin-bottom: 0.5rem;
 }
