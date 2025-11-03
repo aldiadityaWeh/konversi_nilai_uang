@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/konversi_nilai_uang/static/css/main.7529591e.css",
+    "main.js": "/konversi_nilai_uang/static/js/main.fe473ea6.js",
+    "index.html": "/konversi_nilai_uang/index.html",
+    "main.7529591e.css.map": "/konversi_nilai_uang/static/css/main.7529591e.css.map",
+    "main.fe473ea6.js.map": "/konversi_nilai_uang/static/js/main.fe473ea6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7529591e.css",
+    "static/js/main.fe473ea6.js"
+  ]
+}
